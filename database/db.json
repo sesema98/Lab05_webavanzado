@@ -1,0 +1,104 @@
+{
+  "tickets": [
+    {
+      "id": "ccaf075c-ace6-4a83-9abc-697afa25b669",
+      "title": "Prueba de correo",
+      "description": "Probando envío con Gmail corporativo",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "0c0a68b4-692e-4208-bddb-8cb45cac4591",
+      "title": "Prueba de correo",
+      "description": "Probando envio con Gmail corporativo",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "0d687e9a-831f-4a93-aafa-449b12a4eb96",
+      "title": "Prueba de correo",
+      "description": "Probando envio con Gmail corporativo",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "598add25-c545-41d4-b33c-16c8f772410a",
+      "title": "Prueba de correo",
+      "description": "Probando envio con Gmail corporativo",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null
+    },
+    {
+      "id": "d37bb586-832c-4ab9-80f0-139cb57f9407",
+      "title": "No carga la página principal",
+      "description": "Al ingresar al sistema, la pantalla queda en blanco y no muestra ningún contenido.",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "0fea8d85-9227-466e-911a-ba3bf189f0b3",
+      "title": "No carga la página principal",
+      "description": "Al ingresar al sistema, la pantalla queda en blanco y no muestra ningún contenido.",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    }
+  ],
+  "notifications": [
+    {
+      "id": "31f73baf-9c89-4e74-a231-fbc152d12576",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema con login",
+      "status": "pending",
+      "ticketId": "b21f41e7-d677-4d54-98c1-abdc74189608"
+    },
+    {
+      "id": "c2804aa9-1441-4bed-9988-f443ab8f2484",
+      "type": "email",
+      "message": "El ticket b21f41e7-d677-4d54-98c1-abdc74189608 fue asignado a Sergio",
+      "status": "pending",
+      "ticketId": "b21f41e7-d677-4d54-98c1-abdc74189608"
+    },
+    {
+      "id": "f0337570-7476-41eb-87c1-89e20421b9aa",
+      "type": "push",
+      "message": "El ticket b21f41e7-d677-4d54-98c1-abdc74189608 cambió a asignado",
+      "status": "pending",
+      "ticketId": "b21f41e7-d677-4d54-98c1-abdc74189608"
+    },
+    {
+      "id": "b112bd90-eec9-4e4a-b5e5-240c2b9b3927",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba de correo",
+      "status": "error",
+      "ticketId": "0c0a68b4-692e-4208-bddb-8cb45cac4591"
+    },
+    {
+      "id": "de3f38c6-69ac-438f-95ce-fe622b7b4d36",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba de correo",
+      "status": "error",
+      "ticketId": "598add25-c545-41d4-b33c-16c8f772410a"
+    },
+    {
+      "id": "e1867af2-9ead-4d0c-9630-3829a644c410",
+      "type": "email",
+      "message": "Nuevo ticket creado: No carga la página principal",
+      "status": "error",
+      "ticketId": "d37bb586-832c-4ab9-80f0-139cb57f9407"
+    },
+    {
+      "id": "88e6a6d0-4376-4e78-af3b-9eb97e2d37df",
+      "type": "email",
+      "message": "Nuevo ticket creado: No carga la página principal",
+      "status": "error",
+      "ticketId": "0fea8d85-9227-466e-911a-ba3bf189f0b3",
+      "errorMessage": "ETIMEDOUT: Connection timeout"
+    }
+  ]
+}
